@@ -4,7 +4,7 @@ import { FaGithub, FaLinkedinIn, FaYoutube, FaTwitter } from "react-icons/fa";
 
 const socials = [
     { icon: <FaGithub />, path: "https://github.com/Jsimpson7" },
-  { icon: <FaLinkedinIn />, path: "" },
+  { icon: <FaLinkedinIn />, path: "https://www.linkedin.com/in/joshua-simpson-6756a7205/" },
   { icon: <FaYoutube />, path: "" },
     { icon: <FaTwitter />, path: "https://x.com/JoshuaSimpsonn_" },
 ];
